@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brilliantin Family Hotel – Sveti Vlas | Cozy rooms, pool & calm atmosphere</title>
+  <meta name="description" content="Brilliantin Family Hotel in Sveti Vlas – a small family hotel with pool, cozy rooms and a calm atmosphere between the sea and the hills. Accommodation only (no meals included). Direct enquiries with no commission.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Basic Open Graph -->
+  <meta property="og:title" content="Brilliantin Family Hotel – Sveti Vlas">
+  <meta property="og:description" content="Small family hotel in the centre of Sveti Vlas with pool, comfortable rooms and a relaxed atmosphere.">
+  <meta property="og:type" content="website">
+
+  <style>
+    /* Same styles as BG version to keep it simple */
+    :root {
+      --accent: #e6a622;
+      --accent-soft: #f5d28a;
+      --bg: #f7f5f1;
+      --text: #2b2b2b;
+      --muted: #7a7a7a;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(10px);
+      background: rgba(247, 245, 241, 0.9);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      gap: 16px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--accent-soft);
+      background: #fff;
+      flex-shrink: 0;
+    }
+
+    .nav-brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nav-brand-title {
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: width 0.2s ease;
+    }
+
+    .nav-links a:hover::after { width: 100%; }
+
+    .lang-switch {
+      font-size: 13px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .lang-switch span {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .lang-switch a {
+      text-decoration: underline;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 70vh;
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      overflow: hidden;
+      background: #000;
+      color: var(--white);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(to top, rgba(0,0,0,0.55), rgba(0,0,0,0.1)),
+                        url("images/hero (1).jpg");
+      background-size: cover;
+      background-position: center;
+      filter: saturate(1.05);
+      z-index: 0;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 30px;
+      width: 100%;
+      max-width: 1100px;
+      padding: 70px 16px 50px;
+      align-items: center;
+    }
+
+    .hero-left { max-width: 580px; }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0,0,0,0.45);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      margin-bottom: 14px;
+    }
+
+    .hero-badge span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.2;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .hero-subtitle {
+      font-size: 14px;
+      max-width: 480px;
+      color: #f1f1f1;
+      margin-bottom: 18px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      font-size: 13px;
+      margin-bottom: 22px;
+      color: #f3f3f3;
+    }
+
+    .hero-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-meta-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #3a2a10;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: rgba(0,0,0,0.45);
+      color: #f6f6f6;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      border: 1px solid rgba(255,255,255,0.25);
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(0,0,0,0.6);
+    }
+
+    .hero-right { display: none; }
+
+    .hero-card {
+      background: rgba(255,255,255,0.95);
+      color: #222;
+      border-radius: 16px;
+      padding: 16px 16px 12px;
+      box-shadow: 0 16px 45px rgba(0,0,0,0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 320px;
+      margin-left: auto;
+    }
+
+    .hero-card-title {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .hero-card-main {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .hero-card-list {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .hero-card-list li { margin-bottom: 2px; }
+
+    section { padding: 50px 0; }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .section-kicker {
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    .section-subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.95fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    .about-text p {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .about-highlights {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .about-highlight {
+      background: #fff;
+      border-radius: 10px;
+      padding: 8px 10px;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+
+    .about-highlight strong {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 2px;
+    }
+
+    .about-image {
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 14px 30px rgba(0,0,0,0.2);
+    }
+
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .room-card {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .room-image { aspect-ratio: 4 / 3; overflow: hidden; }
+
+    .room-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .room-body {
+      padding: 12px 14px 14px;
+      font-size: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .room-title {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .room-price {
+      font-weight: 600;
+      color: var(--accent);
+      font-size: 14px;
+    }
+
+    .room-meta {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .room-list {
+      list-style: none;
+      padding-left: 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .room-note {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .amenities-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .amenity-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px 12px;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+
+    .amenity-title {
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .amenity-desc {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+    }
+
+    .gallery-item {
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ddd;
+      aspect-ratio: 4 / 3;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.05fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .location-text {
+      font-size: 14px;
+    }
+
+    .location-text p {
+      margin-bottom: 10px;
+    }
+
+    .location-list {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .location-list li {
+      margin-bottom: 4px;
+    }
+
+    .map-wrapper {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+      background: #ccc;
+      min-height: 260px;
+    }
+
+    .map-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+      gap: 22px;
+    }
+
+    .contacts-block {
+      font-size: 14px;
+    }
+
+    .contacts-block h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .contacts-list {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .contacts-list li {
+      margin-bottom: 4px;
+    }
+
+    .contact-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,0.05);
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    form {
+      background: #fff;
+      border-radius: 14px;
+      padding: 14px 14px 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      font-size: 13px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    label {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    input, textarea {
+      padding: 7px 9px;
+      border-radius: 8px;
+      border: 1px solid rgba(0,0,0,0.12);
+      font: inherit;
+      font-size: 13px;
+    }
+
+    textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .form-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .form-note {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid rgba(0,0,0,0.06);
+      padding: 16px 0 20px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    footer .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      align-items: center;
+    }
+
+    footer a {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-right {
+        display: none;
+      }
+      .about-grid,
+      .location-grid,
+      .contacts-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .nav-links {
+        flex-wrap: wrap;
+      }
+      header {
+        position: static;
+      }
+      .hero {
+        min-height: initial;
+      }
+      .hero-inner {
+        padding-top: 40px;
+      }
+      section {
+        padding: 36px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="nav">
+      <div class="nav-left">
+        <div class="nav-logo">
+          <img src="images/logo.jpg" alt="Brilliantin Family Hotel logo">
+        </div>
+        <div class="nav-brand">
+          <div class="nav-brand-title">Brilliantin Family Hotel</div>
+          <div class="nav-brand-sub">Sveti Vlas · Bulgaria</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms & Rates</a>
+        <a href="#amenities">Facilities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+        <div class="lang-switch">
+          <a href="index.html">BG</a> | <span>EN</span>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span></span>
+          <div>Between the sea and the hills · Sveti Vlas</div>
+        </div>
+        <h1 class="hero-title">Brilliantin Family Hotel – calm comfort in the heart of Sveti Vlas</h1>
+        <p class="hero-subtitle">
+          A small family hotel with a friendly atmosphere, pool and cozy rooms, located on a quiet street in the centre of Sveti Vlas – close to the sea, promenade and everyday conveniences.
+        </p>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <span class="hero-meta-dot"></span>
+            <span>Approx. 40 beds in double and triple rooms</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-dot"></span>
+            <span>Accommodation only (no meals included)</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-dot"></span>
+            <span>Pool and quiet courtyard area</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="#contact"><button class="btn-primary">Send an enquiry</button></a>
+          <a href="#rooms"><button class="btn-ghost">View rooms & rates</button></a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-title">Sveti Vlas</div>
+          <div class="hero-card-main">Where the Black Sea meets the Balkan slopes</div>
+          <ul class="hero-card-list">
+            <li>Calm part of the resort, close to daily essentials</li>
+            <li>Within walking distance or short drive from the beach</li>
+            <li>Personal, family-run attitude and relaxed atmosphere</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">About the hotel</div>
+        <h2 class="section-title">A small family hotel that feels like a second home</h2>
+        <p class="section-subtitle">
+          Brilliantin is not a large resort hotel – it is a calm, family-run place for guests who value warmth, simplicity and a relaxed atmosphere close to both sea and hills.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Brilliantin Family Hotel in Sveti Vlas offers around 40 beds in comfortable double and triple rooms. The building is set in the central area of the resort, on a quiet street that is convenient for both walks to the beach and everyday needs such as shops, cafés and public transport.
+          </p>
+          <p>
+            The location combines a classic seaside holiday with a feeling of being close to the hills – on one side you have the bay of Nessebar and Sunny Beach, on the other – the slopes of the Balkan range. Your day can start by the pool in the courtyard and end with lights and views over the coast.
+          </p>
+          <p>
+            Accommodation is on an <strong>“accommodation only”</strong> basis – <strong>meals are not included in the price</strong>. This gives you the freedom to choose where and when to eat: in local family restaurants, on the seaside promenade or while exploring the area. The rooms are simply and practically furnished, with everything you need for a comfortable stay.
+          </p>
+
+          <div class="about-highlights">
+            <div class="about-highlight">
+              <strong>Central Sveti Vlas</strong>
+              <span>Quiet street within walking distance from the beach, promenade and small local restaurants.</span>
+            </div>
+            <div class="about-highlight">
+              <strong>Pool & courtyard</strong>
+              <span>A pleasant outdoor pool and courtyard for afternoon rest, sunbathing and play.</span>
+            </div>
+            <div class="about-highlight">
+              <strong>Home-like feeling</strong>
+              <span>Family-run hotel with personal attitude and a relaxed, unpretentious atmosphere.</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="images/rooms (1).jpg" alt="Interior of a room at Brilliantin Family Hotel">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms -->
+  <section id="rooms">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Rooms & rates</div>
+        <h2 class="section-title">Accommodation for couples, friends and families</h2>
+        <p class="section-subtitle">
+          The hotel offers standard double and triple rooms. Rates are per room per night and do not include meals or drinks.
+        </p>
+      </div>
+
+      <div class="rooms-grid">
+        <!-- Double room -->
+        <article class="room-card">
+          <div class="room-image">
+            <img src="images/rooms (2).jpg" alt="Double room at Brilliantin Family Hotel">
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Standard double room</h3>
+            <div class="room-price">Indicative price range: from 30 to 40 BGN per person / night*</div>
+            <div class="room-meta">Suitable for 2 guests</div>
+            <p>
+              A cozy room for couples or two friends looking for a calm holiday in Sveti Vlas. The interior is simple and functional, with everything you need for a pleasant seaside stay.
+            </p>
+            <ul class="room-list">
+              <li>Private bathroom with toilet</li>
+              <li>Balcony (in some rooms)</li>
+              <li>Air conditioning and heating</li>
+              <li>TV with satellite channels</li>
+              <li>Sea or hill view, depending on room and availability</li>
+            </ul>
+            <p class="room-note">
+              *Rates are indicative and depend on the period and occupancy. Please send an enquiry for an exact offer. Accommodation is on an accommodation-only basis; meals and drinks are not included.
+            </p>
+          </div>
+        </article>
+
+        <!-- Triple room -->
+        <article class="room-card">
+          <div class="room-image">
+            <img src="images/rooms (4).jpg" alt="Triple room at Brilliantin Family Hotel">
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Standard triple room</h3>
+            <div class="room-price">Indicative price range: from 30 to 40 BGN per person / night*</div>
+            <div class="room-meta">Suitable for 3 guests / small family</div>
+            <p>
+              A bit more space for a small family or three adults. The triple room provides a practical base for days at the beach, exploring the area or simply resting by the pool.
+            </p>
+            <ul class="room-list">
+              <li>Private bathroom with toilet</li>
+              <li>Balcony (in some rooms)</li>
+              <li>Air conditioning and heating</li>
+              <li>TV with satellite television</li>
+              <li>Possibility of sea or hill views, depending on the room</li>
+            </ul>
+            <p class="room-note">
+              *Rates are indicative and depend on the period, number of guests and length of stay. Please contact us for a detailed offer. Accommodation does not include meals.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Amenities -->
+  <section id="amenities">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Facilities</div>
+        <h2 class="section-title">Practical facilities for a relaxed stay</h2>
+        <p class="section-subtitle">
+          Brilliantin offers the essential facilities for a calm seaside holiday – without unnecessary luxury, but with attention to what truly matters.
+        </p>
+      </div>
+
+      <div class="amenities-grid">
+        <div class="amenity-card">
+          <div class="amenity-title">Pool & courtyard</div>
+          <div class="amenity-desc">Outdoor pool and courtyard area – suitable for an afternoon rest, sunbathing and children’s play.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">Air conditioning & heating</div>
+          <div class="amenity-desc">Rooms feature air conditioning and heating to keep your stay comfortable in different seasons.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">Private bathrooms</div>
+          <div class="amenity-desc">Each room has its own bathroom with toilet; some also offer a hairdryer.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">Balconies & views</div>
+          <div class="amenity-desc">Some rooms come with a balcony and views towards the sea or the nearby hills.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">TV & essentials</div>
+          <div class="amenity-desc">TV with satellite channels, possibility to use an iron and other small everyday conveniences.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">Accessibility & security</div>
+          <div class="amenity-desc">Options for guests with reduced mobility (depending on availability) and basic security for a calm stay.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Gallery</div>
+        <h2 class="section-title">Brilliantin and Sveti Vlas in pictures</h2>
+        <p class="section-subtitle">
+          Pool, rooms, courtyard and small glimpses of Sveti Vlas – just to help you imagine your holiday before you arrive.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/gallery (1).jpg" alt="Pool area at Brilliantin Family Hotel">
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery (2).jpg" alt="Courtyard and pool at Brilliantin Family Hotel">
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery (3).jpg" alt="Relax area by the pool">
+        </div>
+        <div class="gallery-item">
+          <img src="images/rooms (3).jpg" alt="Room interior at Brilliantin Family Hotel">
+        </div>
+        <div class="gallery-item">
+          <img src="images/rooms (5).jpg" alt="Guest room at Brilliantin Family Hotel">
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery (9).jpg" alt="Overall view of the building and pool">
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery (10).jpg" alt="Evening atmosphere at Brilliantin Family Hotel">
+        </div>
+        <div class="gallery-item">
+          <img src="images/location.jpg" alt="Sveti Vlas surroundings">
+        </div>
+        <div class="gallery-item">
+          <img src="images/hero (2).jpg" alt="Sea view near Sveti Vlas">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section id="location">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Location</div>
+        <h2 class="section-title">Where the sea meets the hills</h2>
+        <p class="section-subtitle">
+          Sveti Vlas is one of the calmer corners of the Bulgarian Black Sea coast – with sea air, hillside slopes and views over the bay of Nessebar and Sunny Beach.
+        </p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-text">
+          <p><strong>Address:</strong><br>
+            22 Tsar Simeon Street<br>
+            8256 Sveti Vlas, Bulgaria
+          </p>
+          <p>
+            Brilliantin Family Hotel is located in the central part of Sveti Vlas, on a quiet street that is convenient for walks to the beach as well as for shops, cafés and public transport. The location works well both for a classic seaside holiday and for small trips around the coast.
+          </p>
+          <ul class="location-list">
+            <li>➤ Beach and seaside promenade – within walking distance</li>
+            <li>➤ Marina and seaside restaurants – a short drive or taxi ride away</li>
+            <li>➤ Easy access to Sunny Beach and Nessebar by car or local transport</li>
+            <li>➤ Good base for combining beach days, coastal walks and day trips in the region</li>
+          </ul>
+        </div>
+        <div class="map-wrapper">
+          <iframe
+            src="https://www.google.com/maps?q=Tsar+Simeon+22,+Sveti+Vlas,+Bulgaria&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Location of Brilliantin Family Hotel in Sveti Vlas">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Contact</div>
+        <h2 class="section-title">Send us an enquiry</h2>
+        <p class="section-subtitle">
+          Fill in the form or contact us by phone or email. We will get back to you with an offer for your preferred dates.
+        </p>
+      </div>
+
+      <div class="contacts-grid">
+        <div class="contacts-block">
+          <h3>Direct contact</h3>
+          <ul class="contacts-list">
+            <li><strong>Phone:</strong> <a href="tel:+359888363496">+359 88 836 3496</a></li>
+            <li><strong>Email:</strong> <a href="mailto:brilliantin.hotel@gmail.com">brilliantin.hotel@gmail.com</a></li>
+            <li><strong>Address:</strong> 22 Tsar Simeon Street, 8256 Sveti Vlas, Bulgaria</li>
+          </ul>
+          <p>You can also reach us via Viber or by phone for quicker contact.</p>
+          <div class="contact-badge">
+            <span>Accommodation only · Meals and drinks are not included in the room price.</span>
+          </div>
+        </div>
+
+        <div>
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <!-- TODO: replace YOUR_FORM_ID with your real Formspree ID or another service -->
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="_replyto" required>
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone</label>
+                <input type="text" id="phone" name="phone">
+              </div>
+              <div class="form-field">
+                <label for="dates">Stay period</label>
+                <input type="text" id="dates" name="dates" placeholder="e.g. 10–15 July">
+              </div>
+              <div class="form-field">
+                <label for="guests">Number of guests</label>
+                <input type="number" id="guests" name="guests" min="1" max="10">
+              </div>
+            </div>
+
+            <div class="form-field" style="margin-top:10px;">
+              <label for="message">Additional details</label>
+              <textarea id="message" name="message" placeholder="Preferred room type, children, special requests..."></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn-primary">Send enquiry</button>
+              <div class="form-note">
+                By submitting this form you agree that your details will be used only for replying and arranging a potential booking.
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> Brilliantin Family Hotel, Sveti Vlas.</div>
+    <div>Website by FSB Web Solutions</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

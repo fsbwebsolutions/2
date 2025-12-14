@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <title>Семеен хотел „Брилянтин“ – Свети Влас | Стаи с изглед, басейн и спокойствие</title>
+  <meta name="description" content="Семеен хотел „Брилянтин“ в Свети Влас – уютен семеен хотел с басейн, стаи с изглед към морето или планината и настаняване без включено изхранване. Директни запитвания без комисионна.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Basic Open Graph -->
+  <meta property="og:title" content="Семеен хотел „Брилянтин“ – Свети Влас">
+  <meta property="og:description" content="Уютен семеен хотел в центъра на Свети Влас, с басейн, комфортни стаи и приятна атмосферa.">
+  <meta property="og:type" content="website">
+
+  <style>
+    :root {
+      --accent: #e6a622;
+      --accent-soft: #f5d28a;
+      --bg: #f7f5f1;
+      --text: #2b2b2b;
+      --muted: #7a7a7a;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(10px);
+      background: rgba(247, 245, 241, 0.9);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      gap: 16px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--accent-soft);
+      background: #fff;
+      flex-shrink: 0;
+    }
+
+    .nav-brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nav-brand-title {
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: width 0.2s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .lang-switch {
+      font-size: 13px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .lang-switch span {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .lang-switch a {
+      text-decoration: underline;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 70vh;
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      overflow: hidden;
+      background: #000;
+      color: var(--white);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(to top, rgba(0,0,0,0.55), rgba(0,0,0,0.1)),
+                        url("images/hero (1).jpg");
+      background-size: cover;
+      background-position: center;
+      filter: saturate(1.05);
+      z-index: 0;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 30px;
+      width: 100%;
+      max-width: 1100px;
+      padding: 70px 16px 50px;
+      align-items: center;
+    }
+
+    .hero-left {
+      max-width: 580px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0,0,0,0.45);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      margin-bottom: 14px;
+    }
+
+    .hero-badge span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.2;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .hero-subtitle {
+      font-size: 14px;
+      max-width: 480px;
+      color: #f1f1f1;
+      margin-bottom: 18px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      font-size: 13px;
+      margin-bottom: 22px;
+      color: #f3f3f3;
+    }
+
+    .hero-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-meta-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #3a2a10;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: rgba(0,0,0,0.45);
+      color: #f6f6f6;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      border: 1px solid rgba(255,255,255,0.25);
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(0,0,0,0.6);
+    }
+
+    .hero-right {
+      display: none;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.95);
+      color: #222;
+      border-radius: 16px;
+      padding: 16px 16px 12px;
+      box-shadow: 0 16px 45px rgba(0,0,0,0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 320px;
+      margin-left: auto;
+    }
+
+    .hero-card-title {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .hero-card-main {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .hero-card-list {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .hero-card-list li {
+      margin-bottom: 2px;
+    }
+
+    /* Sections base */
+    section {
+      padding: 50px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .section-kicker {
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    .section-subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.95fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    .about-text p {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .about-highlights {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .about-highlight {
+      background: #fff;
+      border-radius: 10px;
+      padding: 8px 10px;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+
+    .about-highlight strong {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 2px;
+    }
+
+    .about-image {
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 14px 30px rgba(0,0,0,0.2);
+    }
+
+    /* Rooms */
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .room-card {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .room-image {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+
+    .room-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .room-body {
+      padding: 12px 14px 14px;
+      font-size: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .room-title {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .room-price {
+      font-weight: 600;
+      color: var(--accent);
+      font-size: 14px;
+    }
+
+    .room-meta {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .room-list {
+      list-style: none;
+      padding-left: 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .room-note {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Amenities */
+    .amenities-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .amenity-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px 12px;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+
+    .amenity-title {
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .amenity-desc {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .gallery-item {
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ddd;
+      aspect-ratio: 4 / 3;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Location */
+    .location-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.05fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .location-text {
+      font-size: 14px;
+    }
+
+    .location-text p {
+      margin-bottom: 10px;
+    }
+
+    .location-list {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .location-list li {
+      margin-bottom: 4px;
+    }
+
+    .map-wrapper {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+      background: #ccc;
+      min-height: 260px;
+    }
+
+    .map-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Contacts */
+    .contacts-grid {
+      display: block;
+    }
+
+    .contacts-block {
+      font-size: 14px;
+    }
+
+    .contacts-block h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .contacts-list {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .contacts-list li {
+      margin-bottom: 4px;
+    }
+
+    .contact-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,0.05);
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    form {
+      background: #fff;
+      border-radius: 14px;
+      padding: 14px 14px 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      font-size: 13px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    label {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    input, textarea {
+      padding: 7px 9px;
+      border-radius: 8px;
+      border: 1px solid rgba(0,0,0,0.12);
+      font: inherit;
+      font-size: 13px;
+    }
+
+    textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .form-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .form-note {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid rgba(0,0,0,0.06);
+      padding: 16px 0 20px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    footer .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      align-items: center;
+    }
+
+    footer a {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-right {
+        display: none;
+      }
+      .about-grid,
+      .location-grid,
+      .contacts-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .nav-links {
+        flex-wrap: wrap;
+      }
+      header {
+        position: static;
+      }
+      .hero {
+        min-height: initial;
+      }
+      .hero-inner {
+        padding-top: 40px;
+      }
+      section {
+        padding: 36px 0;
+      }
+      .gallery-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="nav">
+      <div class="nav-left">
+        <div class="nav-logo">
+          <img src="images/logo.jpg" alt="Лого на семеен хотел „Брилянтин“">
+        </div>
+        <div class="nav-brand">
+          <div class="nav-brand-title">Семеен хотел „Брилянтин“</div>
+          <div class="nav-brand-sub">Свети Влас · България</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#about">За хотела</a>
+        <a href="#rooms">Стаи и цени</a>
+        <a href="#amenities">Удобства</a>
+        <a href="#gallery">Галерия</a>
+        <a href="#location">Локация</a>
+        <a href="#contact">Контакти</a>
+        <div class="lang-switch">
+          <span>BG</span> | <a href="en.html">EN</a>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span></span>
+          <div>Между морето и планината · Свети Влас</div>
+        </div>
+        <h1 class="hero-title">Семеен хотел „Брилянтин“ – уют в центъра на Свети Влас</h1>
+        <p class="hero-subtitle">
+          Малък семеен хотел с топла атмосфера, басейн и комфортни стаи, разположен на спокойно място в централната част на Свети Влас – близо до морето, алеите и малките градски радости.
+        </p>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <span class="hero-meta-dot"></span>
+            <span>Леглова база: около 40 места</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-dot"></span>
+            <span>Настаняване без включено изхранване</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-dot"></span>
+            <span>Басейн и тиха дворна част</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="#contact"><button class="btn-primary">Изпратете запитване</button></a>
+          <a href="#rooms"><button class="btn-ghost">Вижте стаи и цени</button></a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-title">Свети Влас</div>
+          <div class="hero-card-main">Мястото, където морето среща Балкана</div>
+          <ul class="hero-card-list">
+            <li>Тихa локация в централната част на курорта</li>
+            <li>Кратко разстояние до плажа и морската алея</li>
+            <li>Уютен семеен хотел с лично отношение</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">За хотела</div>
+        <h2 class="section-title">Малък семеен хотел с чувство за дом</h2>
+        <p class="section-subtitle">
+          „Брилянтин“ е от онези места, които не търсят шум, а предлагат спокойствие – за семейства, приятели и гости, които ценят личното отношение и уютната атмосфера.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Семеен хотел „Брилянтин“ в Свети Влас разполага с около 40 легла, разпределени в комфортни стаи за двама и трима гости. Сградата е разположена в централната част на курорта – на тиха улица, удобна както за разходки към плажа, така и за ежедневните малки нужди като магазини, аптека и заведения.
+          </p>
+          <p>
+            Хотелът съчетава класическа морска почивка с усещането за планина – от едната страна е морето и залива на Несебър, а от другата – склоновете на Балкана. Денят може да започне край басейна в двора и да завърши с гледки към светлините на Слънчев бряг и яхтеното пристанище.
+          </p>
+          <p>
+            Настаняването е без включено изхранване, което дава свобода да изберете къде и кога да се храните – в близките семейни ресторанти, край морската алея или по маршрути в района. Стаите са практично обзаведени и включват всичко необходимо за удобен престой.
+          </p>
+
+          <div class="about-highlights">
+            <div class="about-highlight">
+              <strong>Центъра на Свети Влас</strong>
+              <span>Спокойна уличка, на пешеходно разстояние от плажа, алеите и заведенията.</span>
+            </div>
+            <div class="about-highlight">
+              <strong>Басейн и двор</strong>
+              <span>Подходящ за следобедна почивка, игра на децата и тихи моменти край водата.</span>
+            </div>
+            <div class="about-highlight">
+              <strong>Усещане за дом</strong>
+              <span>Семеен хотел с лично отношение и непретенциозна, но уютна атмосфера.</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="images/rooms (1).jpg" alt="Интериор на стая в семеен хотел „Брилянтин“">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms -->
+  <section id="rooms">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Стаи и цени</div>
+        <h2 class="section-title">Настаняване за двойки, приятели и семейства</h2>
+        <p class="section-subtitle">
+          Хотелът предлага стандартни двойни и тройни стаи. Цените са на стая за нощувка и не включват храна и напитки.
+        </p>
+      </div>
+
+      <div class="rooms-grid">
+        <!-- Double room -->
+        <article class="room-card">
+          <div class="room-image">
+            <img src="images/rooms (2).jpg" alt="Двойна стая в семеен хотел „Брилянтин“">
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Стандартна двойна стая</h3>
+            <div class="room-price">Примерен ценови диапазон: 80лв./40,90€ на нощувка*</div>
+            <div class="room-meta">Подходяща за 2 гости</div>
+            <p>
+              Уютна стая, подходяща за двойки или приятели, които търсят спокойна почивка в Свети Влас. Обзавеждането е практично и предлага всичко необходимо за комфортен престой.
+            </p>
+            <ul class="room-list">
+              <li>Собствена баня и тоалетна</li>
+              <li>Тераса (за част от стаите)</li>
+              <li>Климатик и отопление</li>
+              <li>Телевизор със сателитни канали</li>
+              <li>Гледка към морето или към планината (според наличност)</li>
+            </ul>
+            <p class="room-note">
+              *Цените са ориентировъчни и зависят от периода и заетостта. Моля, изпратете запитване за актуална оферта. Цената не включва храна и напитки.
+            </p>
+          </div>
+        </article>
+
+        <!-- Triple room -->
+        <article class="room-card">
+          <div class="room-image">
+            <img src="images/rooms (4).jpg" alt="Тройна стая в семеен хотел „Брилянтин“">
+          </div>
+          <div class="room-body">
+            <h3 class="room-title">Стандартна тройна стая</h3>
+            <div class="room-price">Цена: 100лв./51,13€ на нощувка*</div>
+            <div class="room-meta">Подходяща за 3 гости / семейство</div>
+            <p>
+              Просторна стая с допълнително легло, подходяща за семейство с дете или трима възрастни. Осигурява удобство и спокойствие след дните, прекарани на плажа или в разходки.
+            </p>
+            <ul class="room-list">
+              <li>Собствена баня и тоалетна</li>
+              <li>Тераса (за част от стаите)</li>
+              <li>Климатик и отопление</li>
+              <li>Телевизор със сателитна телевизия</li>
+              <li>Възможност за изглед към морето или планината (според наличност)</li>
+            </ul>
+            <p class="room-note">
+              *Цените са ориентировъчни и зависят от периода и броя на гостите. Моля, изпратете запитване за конкретна оферта. Настаняването е без включено изхранване.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Amenities -->
+  <section id="amenities">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Удобства</div>
+        <h2 class="section-title">Практични удобства за спокоен престой</h2>
+        <p class="section-subtitle">
+          Хотелът предлага основните удобства за комфортна почивка – без излишен лукс, но с мисъл за детайлите, които наистина имат значение.
+        </p>
+      </div>
+
+      <div class="amenities-grid">
+        <div class="amenity-card">
+          <div class="amenity-title">Басейн и двор</div>
+          <div class="amenity-desc">Открит басейн и уютна дворна част – подходящи за следобедна почивка, слънчеви бани и игра на децата.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">Климатик и отопление</div>
+          <div class="amenity-desc">Стаите разполагат с климатик и отопление, за да бъде престоят Ви комфортен в различните сезони.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">Собствени бани</div>
+          <div class="amenity-desc">Всяка стая е със собствена баня и тоалетна, част от тях – и със сешоар.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">Тераси и изглед</div>
+          <div class="amenity-desc">Част от стаите са с тераса и гледка към морето или към планинските склонове на Балкана.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">Телевизия и удобства</div>
+          <div class="amenity-desc">Телевизор със сателитни канали, възможност за ползване на ютия и други практични удобства за ежедневието.</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-title">Достъпност и сигурност</div>
+          <div class="amenity-desc">Възможност за достъп за хора с по-ниска подвижност (според наличност), както и охрана за спокойствието на гостите.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Галерия</div>
+        <h2 class="section-title">Моменти от „Брилянтин“ и Свети Влас</h2>
+        <p class="section-subtitle">
+          Басейн, стаи, двор и парченца от Свети Влас – така, както изглеждат преди да стегнете багажа.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/gallery (1).jpg" alt="Басейнът на семеен хотел „Брилянтин“">
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery (2).jpg" alt="Дворна част и басейн в хотел „Брилянтин“">
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery (3).jpg" alt="Зона за отдих край басейна">
+        </div>
+        <div class="gallery-item">
+          <img src="images/rooms (3).jpg" alt="Интериор на стая в хотел „Брилянтин“">
+        </div>
+        <div class="gallery-item">
+          <img src="images/rooms (5).jpg" alt="Стая за гости в семеен хотел „Брилянтин“">
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery (9).jpg" alt="Общ изглед към сградата и басейна">
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery (10).jpg" alt="Нощна атмосфера в хотел „Брилянтин“">
+        </div>
+        <div class="gallery-item">
+          <img src="images/location.jpg" alt="Свети Влас и околността">
+        </div>
+        <div class="gallery-item">
+          <img src="images/hero (2).jpg" alt="Изглед към морето в района на Свети Влас">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section id="location">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Локация</div>
+        <h2 class="section-title">Там, където морето среща планината</h2>
+        <p class="section-subtitle">
+          Свети Влас е едно от най-спокойните кътчета на Черноморието – с морски въздух, планински склонове и гледки към залива на Несебър и Слънчев бряг.
+        </p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-text">
+          <p><strong>Адрес:</strong><br>
+            ул. „Цар Симеон“ №22<br>
+            8256 Свети Влас, България
+          </p>
+          <p>
+            Семеен хотел „Брилянтин“ се намира в централната част на Свети Влас – на тиха улица, удобна както за разходки към плажа, така и за ежедневни нужди. В близост има магазини, заведения и спирки за транспорт към Слънчев бряг, Несебър и други курорти по крайбрежието.
+          </p>
+          <ul class="location-list">
+            <li>➤ Плажът и морската алея – на пешеходно разстояние</li>
+            <li>➤ Яхтеното пристанище и заведения – в рамките на кратък курс с кола или такси</li>
+            <li>➤ Несебър и Слънчев бряг – лесно достъпни с градски транспорт или автомобил</li>
+            <li>➤ Подходяща база за комбиниране на плаж, разходки и кратки пътувания в района</li>
+          </ul>
+        </div>
+        <div class="map-wrapper">
+          <!-- Проста Google Maps карта по адреса -->
+          <iframe
+            src="https://www.google.com/maps?q=ул.+Цар+Симеон+22,+Свети+Влас,+България&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Локация на семеен хотел „Брилянтин“ в Свети Влас">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Контакти</div>
+        <h2 class="section-title">Изпратете запитване за престой</h2>
+        <p class="section-subtitle">
+          Свържете се директно по телефон или имейл. Ще Ви отговорим с конкретна оферта за желаните дати.
+        </p>
+      </div>
+
+      <div class="contacts-grid">
+        <div class="contacts-block">
+          <h3>Директна връзка</h3>
+          <ul class="contacts-list">
+            <li><strong>Телефон:</strong> <a href="tel:+359888363496">+359 88 836 3496</a></li>
+            <li><strong>Имейл:</strong> <a href="mailto:brilliantin.hotel@gmail.com">brilliantin.hotel@gmail.com</a></li>
+            <li><strong>Адрес:</strong> ул. „Цар Симеон“ №22, 8256 Свети Влас</li>
+          </ul>
+          <p>Свържете се с нас по телефон или Имейл.</p>
+          <div class="contact-badge">
+            <span>Настаняване без включено изхранване · Цените не включват храна и напитки.</span>
+          </div>
+        </div>
+
+      
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> Семеен хотел „Брилянтин“, Свети Влас.</div>
+    <div>Уебсайт от FSB Web Solutions</div>
+  </div>
+</footer>
+
+<script>
+  // Текуща година във футъра
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
